@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="gsap-pending">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ __('conference.meta.description') }}">
+    <title>@yield('title', __('conference.meta.title')) — VAGO 2026</title>
+    <link rel="icon" href="{{ asset('favicon.ico') }}" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('favicon-32x32.png') }}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('favicon-16x16.png') }}">
+    <link rel="apple-touch-icon" href="{{ asset('apple-touch-icon.png') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @livewireStyles
+</head>
+<body class="min-h-screen bg-page text-body font-sans antialiased">
+    <x-conference-header />
+    <main id="main">
+        @if (session('payment_success'))
+            <div class="bg-primary/10 text-secondary text-center py-3 px-4">{{ session('payment_success') }}</div>
+        @endif
+        @if (session('payment_failed'))
+            <div class="bg-red-50 text-red-700 text-center py-3 px-4">{{ session('payment_failed') }}</div>
+        @endif
+        @yield('content')
+    </main>
+    <x-conference-footer />
+    @livewireScripts
+</body>
+</html>

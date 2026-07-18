@@ -1,0 +1,62 @@
+# Dependencies
+/node_modules
+/vendor
+/AI
+/.cursor
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+/auth.json
+
+# Laravel / Vite
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+
+# Testing & coverage
+/.phpunit.cache
+.phpunit.result.cache
+/coverage
+/.phpactor.json
+
+# Logs & debug
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Homestead / Sail leftovers
+Homestead.json
+Homestead.yaml
+docker-compose.override.yml
+
+# IDE / editors
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Local tooling & dumps
+/.playwright-mcp
+.rnd
+*.zip
+
+# Cursor (keep shared project rules)
+/.cursor/*
+!/.cursor/rules/
+!/.cursor/rules/**

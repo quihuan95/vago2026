@@ -1,0 +1,21 @@
+@theme {
+  --color-primary: #2957d5;
+  --color-secondary: #101660;
+  --color-accent: #9ec9f2;
+  --color-purple: #50279f;
+  --color-navy: #150832;
+  --color-blueDeep: #161e91;
+  --color-page: #ffffff;
+  --color-neutral: #f4f6fb;
+  --color-border: #d5dceb;
+  --color-body: #1c2434;
+  --color-heading: #101660;
+  --color-muted: #5c6578;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --spacing-section: 5rem;
+  --spacing-sectionMobile: 3rem;
+  --spacing-container: 1.5rem;
+}
+

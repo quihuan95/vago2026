@@ -1,0 +1,163 @@
+@import 'tailwindcss';
+@import './design-theme.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../vendor/livewire/livewire/src/features/supportPagination/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+}
+
+html.gsap-pending .js-home-hero,
+html.gsap-pending .js-page-hero,
+html.gsap-pending .js-reveal-section {
+    opacity: 1;
+}
+
+body {
+    text-align: justify;
+    color: var(--color-body, #1c2434);
+    background: var(--color-page, #ffffff);
+}
+
+html[lang='en'] h1.conference-hero-title {
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.js-home-hero .hero-kv-title,
+.js-home-hero .hero-kv-title + p {
+    text-transform: uppercase;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-hero-primary,
+.btn-hero-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 2.75rem;
+    border-radius: 0.5rem;
+    border: 1px solid transparent;
+    font-weight: 600;
+    line-height: 1.25;
+    padding: 0.75rem 1.25rem;
+    text-align: center;
+    text-decoration: none;
+    vertical-align: middle;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+    background: var(--color-primary, #2957D5);
+    border-color: var(--color-primary, #2957D5);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: color-mix(in srgb, var(--color-primary, #2957D5) 88%, #000);
+    border-color: color-mix(in srgb, var(--color-primary, #2957D5) 88%, #000);
+}
+
+.btn-secondary {
+    background: #fff;
+    border-color: var(--color-border, #d5dceb);
+    color: var(--color-secondary, #101660);
+}
+
+.btn-secondary:hover {
+    border-color: var(--color-primary, #2957D5);
+    color: var(--color-primary, #2957D5);
+}
+
+.btn-hero-primary {
+    background: var(--color-accent, #9EC9F2);
+    border-color: var(--color-accent, #9EC9F2);
+    color: var(--color-secondary, #101660);
+}
+
+.btn-hero-primary:hover {
+    background: color-mix(in srgb, var(--color-accent, #9EC9F2) 88%, #fff);
+    border-color: color-mix(in srgb, var(--color-accent, #9EC9F2) 88%, #fff);
+}
+
+.btn-hero-secondary {
+    background: color-mix(in srgb, #fff 8%, transparent);
+    border-color: color-mix(in srgb, var(--color-accent, #9EC9F2) 70%, #fff);
+    color: #fff;
+    backdrop-filter: blur(8px);
+}
+
+.btn-hero-secondary:hover {
+    background: color-mix(in srgb, #fff 16%, transparent);
+    border-color: var(--color-accent, #9EC9F2);
+}
+
+.conference-table {
+    border-collapse: collapse;
+}
+
+.conference-table th,
+.conference-table td {
+    border-bottom: 1px solid var(--color-border, #d5dceb);
+    padding: 0.75rem 1rem;
+}
+
+.conference-table th {
+    color: var(--color-secondary, #101660);
+    font-weight: 600;
+}
+
+.accent-primary {
+    accent-color: var(--color-primary, #2957D5);
+}
+
+.hero-kv {
+    background:
+        radial-gradient(ellipse 80% 60% at 85% 40%, color-mix(in srgb, var(--color-purple, #50279F) 45%, transparent), transparent 55%),
+        radial-gradient(ellipse 50% 40% at 20% 80%, color-mix(in srgb, var(--color-blueDeep, #161E91) 50%, transparent), transparent 50%),
+        linear-gradient(135deg, var(--color-navy, #150832) 0%, var(--color-secondary, #101660) 48%, var(--color-blueDeep, #161E91) 100%);
+}
+
+.hero-kv-glow {
+    background:
+        radial-gradient(circle at 75% 30%, color-mix(in srgb, var(--color-accent, #9EC9F2) 22%, transparent), transparent 42%),
+        radial-gradient(circle at 30% 20%, color-mix(in srgb, var(--color-purple, #50279F) 18%, transparent), transparent 40%);
+}
+
+.hero-kv-mesh {
+    background-image:
+        radial-gradient(circle, color-mix(in srgb, var(--color-accent, #9EC9F2) 35%, transparent) 1px, transparent 1.5px);
+    background-size: 22px 22px;
+    mask-image: radial-gradient(ellipse 70% 70% at 70% 45%, #000 20%, transparent 75%);
+}
+
+.hero-kv-event {
+    background: linear-gradient(90deg, var(--color-accent, #9EC9F2), color-mix(in srgb, var(--color-accent, #9EC9F2) 40%, #fff), var(--color-purple, #50279F));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.conference-hero-glow {
+    background:
+        radial-gradient(circle at 15% 20%, color-mix(in srgb, var(--color-accent, #9EC9F2) 18%, transparent), transparent 45%),
+        radial-gradient(circle at 85% 0%, color-mix(in srgb, var(--color-purple, #50279F) 10%, transparent), transparent 40%);
+}
+
+.hero-kv-figure {
+    filter: drop-shadow(0 0 40px color-mix(in srgb, var(--color-accent, #9EC9F2) 35%, transparent));
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+.js-site-header.is-scrolled {
+    box-shadow: 0 1px 0 color-mix(in srgb, var(--color-border, #d5dceb) 80%, transparent);
+}

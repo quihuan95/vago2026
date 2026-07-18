@@ -1,0 +1,24 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "design:lint": "designmd lint DESIGN.md",
+        "design:export": "designmd export --format css-tailwind DESIGN.md > resources/css/design-theme.css",
+        "build": "npm run design:export && vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "@google/design.md": "^0.3.0",
+        "@tailwindcss/vite": "^4.0.0",
+        "axios": "^1.7.4",
+        "concurrently": "^9.0.1",
+        "laravel-vite-plugin": "^1.2.0",
+        "tailwindcss": "^4.0.0",
+        "vite": "^6.0.11"
+    },
+    "dependencies": {
+        "alpinejs": "^3.15.12",
+        "gsap": "^3.15.0",
+        "lenis": "^1.3.25"
+    }
+}
